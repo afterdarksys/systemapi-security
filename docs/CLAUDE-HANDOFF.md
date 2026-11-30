@@ -14,8 +14,9 @@ current authentication, tenancy, enrollment, storage, and UI conventions. Do not
 assume any remote endpoint named below already exists.
 
 Read `docs/modules.md`, `docs/architecture.md`, `internal/engine/report.go`,
-`internal/modules/modules.go`, and `internal/api/api.go` first. The DESIGN file
-points at the surrounding systemapi/adssh/sah ecosystem. Preserve suite enrollment
+`internal/modules/modules.go`, and `internal/api/api.go` first. The
+[minimum-scope review](minimum-scope.md) records the surrounding systemapi/adssh/sah
+ecosystem; the [product roadmap](security-product-roadmap.md) sequences future work. Preserve suite enrollment
 and control-plane audit ownership in systemapi; secsvc is a single-host service.
 
 ## Existing local integration surface
